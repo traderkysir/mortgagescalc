@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3481664153679424" crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DTI Ratio Calculator — MortgagesCalc</title>
+<meta name="description" content="Calculate front-end and back-end DTI to see if you qualify.">
+<link rel="canonical" href="https://mortgagescalc.net/tools/dti.html">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header__inner">
+    <a href="/" class="logo">🏠 Mortgages<span>Calc</span></a>
+    <nav><ul class="nav-links">
+      <li><a href="/#payment">Payment</a></li>
+      <li><a href="/#afford">Affordability</a></li>
+      <li><a href="/#refi">Refinance</a></li>
+      <li><a href="/#costs">Costs</a></li>
+      <li><a href="/#equity">Equity</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+<nav class="breadcrumb"><div class="breadcrumb__inner"><a href="/">Home</a><span class="sep">›</span><a href="/#afford">Calculators</a><span class="sep">›</span>DTI Ratio Calculator</div></nav>
+<main class="calc-layout">
+  <div>
+    <div class="calc-card">
+      <h1>DTI Ratio Calculator</h1>
+      <p class="lede">Calculate front-end and back-end DTI to see if you qualify.</p>
+      <div class="field-grid"><div class="field"><label for="income">Annual Income ($)</label><input type="number" id="income" value="95000" step="1000"></div><div class="field"><label for="pi">Monthly P&I ($)</label><input type="number" id="pi" value="1850" step="10"></div></div>
+<div class="field-grid"><div class="field"><label for="tax">Monthly Tax ($)</label><input type="number" id="tax" value="350" step="10"></div><div class="field"><label for="ins">Monthly Insurance ($)</label><input type="number" id="ins" value="125" step="10"></div></div>
+<div class="field-grid"><div class="field"><label for="pmi">Monthly PMI ($)</label><input type="number" id="pmi" value="180" step="10"></div><div class="field"><label for="debts">Other Monthly Debts ($)</label><input type="number" id="debts" value="500" step="50"></div></div>
+      <button class="btn" onclick="calc()">Calculate</button>
+      <div id="errMsg" class="error-msg" style="display:none"></div>
+      <div class="result-box" id="result">
+        <h3>Back-End DTI</h3>
+        <div class="result-primary" id="primaryOut">—</div>
+        <div class="result-grid">
+<div class="result-item"><div class="label">Front-End DTI</div><div class="val" id="out_frontDTI">—</div></div>
+<div class="result-item"><div class="label">Verdict</div><div class="val" id="out_verdict">—</div></div>
+<div class="result-item"><div class="label">Monthly Income</div><div class="val" id="out_monthlyInc">—</div></div>
+<div class="result-item"><div class="label">Total Monthly Debt</div><div class="val" id="out_totalDebt">—</div></div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="info-box">
+      <h3>How it works</h3>
+      <p><strong>Front-end DTI</strong> = housing payment ÷ gross monthly income. <strong>Back-end DTI</strong> = (housing + all other debts) ÷ gross monthly income. Conventional loans typically cap back-end DTI at 43%; FHA allows up to 50% with strong compensating factors.</p>
+    </div>
+    <div class="disclaimer">For informational purposes only. Not financial advice.</div>
+  </div>
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h4>Related Tools</h4>
+      <ul><li><a href="/tools/affordability.html">Home Affordability</a></li>
+<li><a href="/tools/max-loan.html">Maximum Loan Amount</a></li>
+<li><a href="/tools/down-payment.html">Down Payment Calculator</a></li>
+<li><a href="/tools/income-required.html">Income Required Calculator</a></li></ul>
+    </div>
+    <div class="sidebar-card">
+      <h4>All Categories</h4>
+      <ul>
+        <li><a href="/#payment">💳 Payment</a></li>
+        <li><a href="/#afford">🏠 Affordability</a></li>
+        <li><a href="/#refi">🔄 Refinance</a></li>
+        <li><a href="/#costs">🧾 Costs &amp; Fees</a></li>
+        <li><a href="/#equity">📈 Equity</a></li>
+      </ul>
+    </div>
+  </aside>
+</main>
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <h4>MortgagesCalc</h4>
+      <p style="font-size:13px;color:#94A3B8">25 free mortgage tools for buyers, refinancers, and homeowners. Independent and ad-supported. No signup, no fees.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="/tools/monthly-payment.html">Monthly Payment</a></li>
+        <li><a href="/tools/affordability.html">Affordability</a></li>
+        <li><a href="/tools/refinance.html">Refinance</a></li>
+        <li><a href="/tools/closing-costs.html">Closing Costs</a></li>
+        <li><a href="/tools/rent-vs-buy.html">Rent vs Buy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="/#payment">Payment</a></li>
+        <li><a href="/#afford">Affordability</a></li>
+        <li><a href="/#refi">Refinance</a></li>
+        <li><a href="/#costs">Costs &amp; Fees</a></li>
+        <li><a href="/#equity">Equity</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 MortgagesCalc · For informational purposes only · Not financial advice</div>
+</footer>
+<script src="/js/common.js"></script>
+<script>
+function calc() {
+const income = getNum('income'), pi = getNum('pi')||0, tax = getNum('tax')||0, ins = getNum('ins')||0, pmi = getNum('pmi')||0, debts = getNum('debts')||0;
+if (!(income>0)) { showError('errMsg','Please enter your annual income.'); return; }
+clearError('errMsg');
+const monthlyInc = income/12;
+const housing = pi + tax + ins + pmi;
+const totalDebt = housing + debts;
+const frontDTI = (housing/monthlyInc)*100;
+const backDTI = (totalDebt/monthlyInc)*100;
+let verdict, color;
+if (backDTI <= 36) { verdict = 'Excellent'; color='green'; }
+else if (backDTI <= 43) { verdict = 'Good'; color='green'; }
+else if (backDTI <= 50) { verdict = 'Marginal'; color=''; }
+else { verdict = 'Too High'; color='red'; }
+document.getElementById('primaryOut').textContent = fmtPct(backDTI, 1);
+document.getElementById('out_frontDTI').textContent = fmtPct(frontDTI, 1);
+const v = document.getElementById('out_verdict');
+v.textContent = verdict;
+v.className = 'val ' + color;
+document.getElementById('out_monthlyInc').textContent = fmtMoneyRound(monthlyInc);
+document.getElementById('out_totalDebt').textContent = fmtMoneyRound(totalDebt);
+showResult('result');
+}
+</script>
+</body>
+</html>

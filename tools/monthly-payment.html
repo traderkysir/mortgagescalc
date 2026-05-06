@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3481664153679424" crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monthly Mortgage Payment — MortgagesCalc</title>
+<meta name="description" content="Calculate your monthly principal & interest payment for any mortgage.">
+<link rel="canonical" href="https://mortgagescalc.net/tools/monthly-payment.html">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header__inner">
+    <a href="/" class="logo">🏠 Mortgages<span>Calc</span></a>
+    <nav><ul class="nav-links">
+      <li><a href="/#payment">Payment</a></li>
+      <li><a href="/#afford">Affordability</a></li>
+      <li><a href="/#refi">Refinance</a></li>
+      <li><a href="/#costs">Costs</a></li>
+      <li><a href="/#equity">Equity</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+<nav class="breadcrumb"><div class="breadcrumb__inner"><a href="/">Home</a><span class="sep">›</span><a href="/#payment">Calculators</a><span class="sep">›</span>Monthly Mortgage Payment</div></nav>
+<main class="calc-layout">
+  <div>
+    <div class="calc-card">
+      <h1>Monthly Mortgage Payment</h1>
+      <p class="lede">Calculate your monthly principal & interest payment for any mortgage.</p>
+      <div class="field-grid"><div class="field"><label for="price">Home Price ($)</label><input type="number" id="price" value="450000" step="1000"></div><div class="field"><label for="down">Down Payment ($)</label><input type="number" id="down" value="90000" step="1000"></div></div>
+<div class="field-grid"><div class="field"><label for="rate">Interest Rate (%)</label><input type="number" id="rate" value="6.75" step="0.01"></div><div class="field"><label for="term">Loan Term</label><select id="term"><option value="360">30 Years</option><option value="240">20 Years</option><option value="180">15 Years</option><option value="120">10 Years</option></select></div></div>
+      <button class="btn" onclick="calc()">Calculate</button>
+      <div id="errMsg" class="error-msg" style="display:none"></div>
+      <div class="result-box" id="result">
+        <h3>Monthly P&I</h3>
+        <div class="result-primary" id="primaryOut">—</div>
+        <div class="result-grid">
+<div class="result-item"><div class="label">Loan Amount</div><div class="val" id="out_loanAmt">—</div></div>
+<div class="result-item"><div class="label">Total Paid</div><div class="val" id="out_totalPaid">—</div></div>
+<div class="result-item"><div class="label">Total Interest</div><div class="val" id="out_totalInt">—</div></div>
+<div class="result-item"><div class="label">Down Payment %</div><div class="val" id="out_downPct">—</div></div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="info-box">
+      <h3>How it works</h3>
+      <p><strong>Formula:</strong> M = P · [r(1+r)<sup>n</sup>] / [(1+r)<sup>n</sup> − 1]</p><p>P = loan principal, r = monthly rate (annual÷12÷100), n = number of monthly payments. P&I covers principal and interest only — taxes, insurance, PMI, and HOA are not included.</p>
+    </div>
+    <div class="disclaimer">For informational purposes only. Not financial advice.</div>
+  </div>
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h4>Related Tools</h4>
+      <ul><li><a href="/tools/amortization.html">Amortization Schedule</a></li>
+<li><a href="/tools/payoff.html">Mortgage Payoff Calculator</a></li>
+<li><a href="/tools/biweekly.html">Bi-Weekly Payment Calculator</a></li>
+<li><a href="/tools/extra-payment.html">Extra Payment Savings</a></li></ul>
+    </div>
+    <div class="sidebar-card">
+      <h4>All Categories</h4>
+      <ul>
+        <li><a href="/#payment">💳 Payment</a></li>
+        <li><a href="/#afford">🏠 Affordability</a></li>
+        <li><a href="/#refi">🔄 Refinance</a></li>
+        <li><a href="/#costs">🧾 Costs &amp; Fees</a></li>
+        <li><a href="/#equity">📈 Equity</a></li>
+      </ul>
+    </div>
+  </aside>
+</main>
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <h4>MortgagesCalc</h4>
+      <p style="font-size:13px;color:#94A3B8">25 free mortgage tools for buyers, refinancers, and homeowners. Independent and ad-supported. No signup, no fees.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="/tools/monthly-payment.html">Monthly Payment</a></li>
+        <li><a href="/tools/affordability.html">Affordability</a></li>
+        <li><a href="/tools/refinance.html">Refinance</a></li>
+        <li><a href="/tools/closing-costs.html">Closing Costs</a></li>
+        <li><a href="/tools/rent-vs-buy.html">Rent vs Buy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="/#payment">Payment</a></li>
+        <li><a href="/#afford">Affordability</a></li>
+        <li><a href="/#refi">Refinance</a></li>
+        <li><a href="/#costs">Costs &amp; Fees</a></li>
+        <li><a href="/#equity">Equity</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 MortgagesCalc · For informational purposes only · Not financial advice</div>
+</footer>
+<script src="/js/common.js"></script>
+<script>
+function calc() {
+const price = getNum('price'), down = getNum('down'), rate = getNum('rate');
+const months = parseInt(getSel('term'));
+if (!(price>0) || !(rate>=0)) { showError('errMsg','Please enter valid home price and rate.'); return; }
+clearError('errMsg');
+const loan = price - down;
+const m = monthlyPayment(loan, rate, months);
+const totalPaid = m * months;
+const totalInt = totalPaid - loan;
+document.getElementById('primaryOut').textContent = fmtMoney(m);
+document.getElementById('out_loanAmt').textContent = fmtMoneyRound(loan);
+document.getElementById('out_totalPaid').textContent = fmtMoneyRound(totalPaid);
+document.getElementById('out_totalInt').textContent = fmtMoneyRound(totalInt);
+document.getElementById('out_downPct').textContent = fmtPct((down/price)*100, 1);
+showResult('result');
+}
+</script>
+</body>
+</html>

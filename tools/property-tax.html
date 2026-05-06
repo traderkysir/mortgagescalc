@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3481664153679424" crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Property Tax Calculator — MortgagesCalc</title>
+<meta name="description" content="Estimate annual and monthly property tax based on home value and tax rate.">
+<link rel="canonical" href="https://mortgagescalc.net/tools/property-tax.html">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header__inner">
+    <a href="/" class="logo">🏠 Mortgages<span>Calc</span></a>
+    <nav><ul class="nav-links">
+      <li><a href="/#payment">Payment</a></li>
+      <li><a href="/#afford">Affordability</a></li>
+      <li><a href="/#refi">Refinance</a></li>
+      <li><a href="/#costs">Costs</a></li>
+      <li><a href="/#equity">Equity</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+<nav class="breadcrumb"><div class="breadcrumb__inner"><a href="/">Home</a><span class="sep">›</span><a href="/#costs">Calculators</a><span class="sep">›</span>Property Tax Calculator</div></nav>
+<main class="calc-layout">
+  <div>
+    <div class="calc-card">
+      <h1>Property Tax Calculator</h1>
+      <p class="lede">Estimate annual and monthly property tax based on home value and tax rate.</p>
+      <div class="field-grid"><div class="field"><label for="value">Home Value ($)</label><input type="number" id="value" value="450000" step="1000"></div><div class="field"><label for="assess">Assessment Ratio (%)</label><input type="number" id="assess" value="100" step="1"></div></div>
+<div class="field"><label for="taxRate">Annual Tax Rate (%)</label><input type="number" id="taxRate" value="1.2" step="0.01"></div>
+      <button class="btn" onclick="calc()">Calculate</button>
+      <div id="errMsg" class="error-msg" style="display:none"></div>
+      <div class="result-box" id="result">
+        <h3>Annual Property Tax</h3>
+        <div class="result-primary" id="primaryOut">—</div>
+        <div class="result-grid">
+<div class="result-item"><div class="label">Monthly Escrow</div><div class="val" id="out_monthlyEsc">—</div></div>
+<div class="result-item"><div class="label">Assessed Value</div><div class="val" id="out_assessedVal">—</div></div>
+<div class="result-item"><div class="label">Effective Rate</div><div class="val" id="out_effectiveRate">—</div></div>
+<div class="result-item"><div class="label">Daily</div><div class="val" id="out_dailyTax">—</div></div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="info-box">
+      <h3>How it works</h3>
+      <p>Many states assess property at less than market value. The effective rate (annual tax ÷ market value) gives a true comparison across regions. National average is roughly 1.1%, but rates vary from ~0.3% (Hawaii) to ~2.5% (New Jersey, Illinois).</p>
+    </div>
+    <div class="disclaimer">For informational purposes only. Not financial advice.</div>
+  </div>
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h4>Related Tools</h4>
+      <ul><li><a href="/tools/closing-costs.html">Closing Costs Calculator</a></li>
+<li><a href="/tools/pmi.html">PMI Calculator</a></li>
+<li><a href="/tools/home-insurance.html">Home Insurance Estimator</a></li>
+<li><a href="/tools/piti.html">PITI Calculator</a></li></ul>
+    </div>
+    <div class="sidebar-card">
+      <h4>All Categories</h4>
+      <ul>
+        <li><a href="/#payment">💳 Payment</a></li>
+        <li><a href="/#afford">🏠 Affordability</a></li>
+        <li><a href="/#refi">🔄 Refinance</a></li>
+        <li><a href="/#costs">🧾 Costs &amp; Fees</a></li>
+        <li><a href="/#equity">📈 Equity</a></li>
+      </ul>
+    </div>
+  </aside>
+</main>
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <h4>MortgagesCalc</h4>
+      <p style="font-size:13px;color:#94A3B8">25 free mortgage tools for buyers, refinancers, and homeowners. Independent and ad-supported. No signup, no fees.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="/tools/monthly-payment.html">Monthly Payment</a></li>
+        <li><a href="/tools/affordability.html">Affordability</a></li>
+        <li><a href="/tools/refinance.html">Refinance</a></li>
+        <li><a href="/tools/closing-costs.html">Closing Costs</a></li>
+        <li><a href="/tools/rent-vs-buy.html">Rent vs Buy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="/#payment">Payment</a></li>
+        <li><a href="/#afford">Affordability</a></li>
+        <li><a href="/#refi">Refinance</a></li>
+        <li><a href="/#costs">Costs &amp; Fees</a></li>
+        <li><a href="/#equity">Equity</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 MortgagesCalc · For informational purposes only · Not financial advice</div>
+</footer>
+<script src="/js/common.js"></script>
+<script>
+function calc() {
+const value = getNum('value'), assess = getNum('assess')||100, rate = getNum('taxRate');
+if (!(value>0) || !(rate>=0)) { showError('errMsg','Please enter valid value and rate.'); return; }
+clearError('errMsg');
+const assessed = value * (assess/100);
+const annual = assessed * (rate/100);
+const monthly = annual/12;
+const effective = (annual/value)*100;
+document.getElementById('primaryOut').textContent = fmtMoneyRound(annual);
+document.getElementById('out_monthlyEsc').textContent = fmtMoney(monthly);
+document.getElementById('out_assessedVal').textContent = fmtMoneyRound(assessed);
+document.getElementById('out_effectiveRate').textContent = fmtPct(effective, 3);
+document.getElementById('out_dailyTax').textContent = fmtMoney(annual/365);
+showResult('result');
+}
+</script>
+</body>
+</html>

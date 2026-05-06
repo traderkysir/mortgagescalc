@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3481664153679424" crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rent vs Buy Calculator — MortgagesCalc</title>
+<meta name="description" content="Compare the long-run financial outcome of renting vs buying.">
+<link rel="canonical" href="https://mortgagescalc.net/tools/rent-vs-buy.html">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header__inner">
+    <a href="/" class="logo">🏠 Mortgages<span>Calc</span></a>
+    <nav><ul class="nav-links">
+      <li><a href="/#payment">Payment</a></li>
+      <li><a href="/#afford">Affordability</a></li>
+      <li><a href="/#refi">Refinance</a></li>
+      <li><a href="/#costs">Costs</a></li>
+      <li><a href="/#equity">Equity</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+<nav class="breadcrumb"><div class="breadcrumb__inner"><a href="/">Home</a><span class="sep">›</span><a href="/#equity">Calculators</a><span class="sep">›</span>Rent vs Buy Calculator</div></nav>
+<main class="calc-layout">
+  <div>
+    <div class="calc-card">
+      <h1>Rent vs Buy Calculator</h1>
+      <p class="lede">Compare the long-run financial outcome of renting vs buying.</p>
+      <div class="field-grid"><div class="field"><label for="price">Home Price ($)</label><input type="number" id="price" value="450000" step="1000"></div><div class="field"><label for="down">Down Payment ($)</label><input type="number" id="down" value="90000" step="1000"></div></div>
+<div class="field-grid"><div class="field"><label for="rate">Mortgage Rate (%)</label><input type="number" id="rate" value="6.75" step="0.01"></div><div class="field"><label for="rent">Monthly Rent ($)</label><input type="number" id="rent" value="2400" step="50"></div></div>
+<div class="field-grid"><div class="field"><label for="appr">Annual Appreciation (%)</label><input type="number" id="appr" value="3.5" step="0.1"></div><div class="field"><label for="rentInc">Annual Rent Increase (%)</label><input type="number" id="rentInc" value="4" step="0.1"></div></div>
+<div class="field"><label for="yrs">Years to Compare</label><input type="number" id="yrs" value="10" step="1"></div>
+      <button class="btn" onclick="calc()">Calculate</button>
+      <div id="errMsg" class="error-msg" style="display:none"></div>
+      <div class="result-box" id="result">
+        <h3>Buying Advantage</h3>
+        <div class="result-primary" id="primaryOut">—</div>
+        <div class="result-grid">
+<div class="result-item"><div class="label">Net Buy Cost</div><div class="val" id="out_netBuy">—</div></div>
+<div class="result-item"><div class="label">Net Rent Cost</div><div class="val" id="out_netRent">—</div></div>
+<div class="result-item"><div class="label">Home Value End</div><div class="val" id="out_homeValEnd">—</div></div>
+<div class="result-item"><div class="label">Equity Built</div><div class="val" id="out_equityBuilt">—</div></div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="info-box">
+      <h3>How it works</h3>
+      <p>Buying typically wins past year 5–7 in most markets due to equity buildup and home appreciation. Renting wins for shorter horizons because of upfront transaction costs (closing fees, moving). This calculator omits opportunity cost on the down payment — for a fairer apples-to-apples view, consider what that money could earn invested.</p>
+    </div>
+    <div class="disclaimer">For informational purposes only. Not financial advice.</div>
+  </div>
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h4>Related Tools</h4>
+      <ul><li><a href="/tools/loan-balance.html">Loan Balance Calculator</a></li>
+<li><a href="/tools/equity.html">Home Equity Calculator</a></li>
+<li><a href="/tools/ltv.html">LTV Calculator</a></li>
+<li><a href="/tools/monthly-payment.html">Monthly Mortgage Payment</a></li></ul>
+    </div>
+    <div class="sidebar-card">
+      <h4>All Categories</h4>
+      <ul>
+        <li><a href="/#payment">💳 Payment</a></li>
+        <li><a href="/#afford">🏠 Affordability</a></li>
+        <li><a href="/#refi">🔄 Refinance</a></li>
+        <li><a href="/#costs">🧾 Costs &amp; Fees</a></li>
+        <li><a href="/#equity">📈 Equity</a></li>
+      </ul>
+    </div>
+  </aside>
+</main>
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <h4>MortgagesCalc</h4>
+      <p style="font-size:13px;color:#94A3B8">25 free mortgage tools for buyers, refinancers, and homeowners. Independent and ad-supported. No signup, no fees.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="/tools/monthly-payment.html">Monthly Payment</a></li>
+        <li><a href="/tools/affordability.html">Affordability</a></li>
+        <li><a href="/tools/refinance.html">Refinance</a></li>
+        <li><a href="/tools/closing-costs.html">Closing Costs</a></li>
+        <li><a href="/tools/rent-vs-buy.html">Rent vs Buy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="/#payment">Payment</a></li>
+        <li><a href="/#afford">Affordability</a></li>
+        <li><a href="/#refi">Refinance</a></li>
+        <li><a href="/#costs">Costs &amp; Fees</a></li>
+        <li><a href="/#equity">Equity</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 MortgagesCalc · For informational purposes only · Not financial advice</div>
+</footer>
+<script src="/js/common.js"></script>
+<script>
+function calc() {
+const price = getNum('price'), down = getNum('down')||0, rate = getNum('rate'), rent = getNum('rent'), appr = getNum('appr')||0, rentInc = getNum('rentInc')||0, yrs = getNum('yrs');
+if (!(price>0) || !(rent>0) || !(yrs>0)) { showError('errMsg','Please enter valid values.'); return; }
+clearError('errMsg');
+const loan = price - down;
+const months = 360;
+const m = monthlyPayment(loan, rate, months);
+const r = rate/100/12;
+let bal = loan, paymentsMade = yrs*12, buyCost = down;
+for (let i=0; i<paymentsMade && bal>0; i++){
+  const interest = bal*r;
+  bal -= (m - interest);
+  buyCost += m;
+}
+if (bal < 0) bal = 0;
+buyCost += price * 0.01 * yrs;  // 1% annual maintenance
+const homeValEnd = price * Math.pow(1 + appr/100, yrs);
+const equityBuilt = homeValEnd - bal;
+const netBuy = buyCost - equityBuilt;
+let rentCost = 0, monthlyRent = rent;
+for (let y=0; y<yrs; y++){
+  rentCost += monthlyRent * 12;
+  monthlyRent *= (1 + rentInc/100);
+}
+const advantage = rentCost - netBuy;
+const buyWins = advantage > 0;
+document.getElementById('primaryOut').textContent = (buyWins ? 'Buy wins by ' : 'Rent wins by ') + fmtMoneyRound(Math.abs(advantage));
+document.getElementById('out_netBuy').textContent = fmtMoneyRound(netBuy);
+document.getElementById('out_netRent').textContent = fmtMoneyRound(rentCost);
+document.getElementById('out_homeValEnd').textContent = fmtMoneyRound(homeValEnd);
+document.getElementById('out_equityBuilt').textContent = fmtMoneyRound(equityBuilt);
+showResult('result');
+}
+</script>
+</body>
+</html>

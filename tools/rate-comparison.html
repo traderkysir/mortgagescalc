@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3481664153679424" crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rate Comparison — MortgagesCalc</title>
+<meta name="description" content="Side-by-side comparison of two interest rates on the same loan.">
+<link rel="canonical" href="https://mortgagescalc.net/tools/rate-comparison.html">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header__inner">
+    <a href="/" class="logo">🏠 Mortgages<span>Calc</span></a>
+    <nav><ul class="nav-links">
+      <li><a href="/#payment">Payment</a></li>
+      <li><a href="/#afford">Affordability</a></li>
+      <li><a href="/#refi">Refinance</a></li>
+      <li><a href="/#costs">Costs</a></li>
+      <li><a href="/#equity">Equity</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+<nav class="breadcrumb"><div class="breadcrumb__inner"><a href="/">Home</a><span class="sep">›</span><a href="/#refi">Calculators</a><span class="sep">›</span>Rate Comparison</div></nav>
+<main class="calc-layout">
+  <div>
+    <div class="calc-card">
+      <h1>Rate Comparison</h1>
+      <p class="lede">Side-by-side comparison of two interest rates on the same loan.</p>
+      <div class="field-grid"><div class="field"><label for="loan">Loan Amount ($)</label><input type="number" id="loan" value="360000" step="1000"></div><div class="field"><label for="term">Term</label><select id="term"><option value="360">30 Years</option><option value="240">20 Years</option><option value="180">15 Years</option><option value="120">10 Years</option></select></div></div>
+<div class="field-grid"><div class="field"><label for="rateA">Rate A (%)</label><input type="number" id="rateA" value="6.75" step="0.01"></div><div class="field"><label for="rateB">Rate B (%)</label><input type="number" id="rateB" value="6.25" step="0.01"></div></div>
+      <button class="btn" onclick="calc()">Calculate</button>
+      <div id="errMsg" class="error-msg" style="display:none"></div>
+      <div class="result-box" id="result">
+        <h3>Monthly Difference</h3>
+        <div class="result-primary" id="primaryOut">—</div>
+        <div class="result-grid">
+<div class="result-item"><div class="label">Payment A</div><div class="val" id="out_pmtA">—</div></div>
+<div class="result-item"><div class="label">Payment B</div><div class="val" id="out_pmtB">—</div></div>
+<div class="result-item"><div class="label">Total Cost A</div><div class="val" id="out_totalA">—</div></div>
+<div class="result-item"><div class="label">Total Cost B</div><div class="val" id="out_totalB">—</div></div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="info-box">
+      <h3>How it works</h3>
+      <p>Even small rate differences compound dramatically over a 30-year mortgage. A 0.5% rate drop on a $360K loan saves ~$120/month and ~$43,000 over the life of the loan.</p>
+    </div>
+    <div class="disclaimer">For informational purposes only. Not financial advice.</div>
+  </div>
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h4>Related Tools</h4>
+      <ul><li><a href="/tools/refinance.html">Refinance Calculator</a></li>
+<li><a href="/tools/refi-breakeven.html">Refinance Break-Even</a></li>
+<li><a href="/tools/cash-out-refi.html">Cash-Out Refinance</a></li>
+<li><a href="/tools/arm-vs-fixed.html">ARM vs Fixed</a></li></ul>
+    </div>
+    <div class="sidebar-card">
+      <h4>All Categories</h4>
+      <ul>
+        <li><a href="/#payment">💳 Payment</a></li>
+        <li><a href="/#afford">🏠 Affordability</a></li>
+        <li><a href="/#refi">🔄 Refinance</a></li>
+        <li><a href="/#costs">🧾 Costs &amp; Fees</a></li>
+        <li><a href="/#equity">📈 Equity</a></li>
+      </ul>
+    </div>
+  </aside>
+</main>
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <h4>MortgagesCalc</h4>
+      <p style="font-size:13px;color:#94A3B8">25 free mortgage tools for buyers, refinancers, and homeowners. Independent and ad-supported. No signup, no fees.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="/tools/monthly-payment.html">Monthly Payment</a></li>
+        <li><a href="/tools/affordability.html">Affordability</a></li>
+        <li><a href="/tools/refinance.html">Refinance</a></li>
+        <li><a href="/tools/closing-costs.html">Closing Costs</a></li>
+        <li><a href="/tools/rent-vs-buy.html">Rent vs Buy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="/#payment">Payment</a></li>
+        <li><a href="/#afford">Affordability</a></li>
+        <li><a href="/#refi">Refinance</a></li>
+        <li><a href="/#costs">Costs &amp; Fees</a></li>
+        <li><a href="/#equity">Equity</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 MortgagesCalc · For informational purposes only · Not financial advice</div>
+</footer>
+<script src="/js/common.js"></script>
+<script>
+function calc() {
+const loan = getNum('loan'), rA = getNum('rateA'), rB = getNum('rateB');
+const months = parseInt(getSel('term'));
+if (!(loan>0)) { showError('errMsg','Please enter valid loan amount.'); return; }
+clearError('errMsg');
+const mA = monthlyPayment(loan, rA, months);
+const mB = monthlyPayment(loan, rB, months);
+const diff = Math.abs(mA - mB);
+document.getElementById('primaryOut').textContent = fmtMoney(diff);
+document.getElementById('out_pmtA').textContent = fmtMoney(mA);
+document.getElementById('out_pmtB').textContent = fmtMoney(mB);
+document.getElementById('out_totalA').textContent = fmtMoneyRound(mA * months);
+document.getElementById('out_totalB').textContent = fmtMoneyRound(mB * months);
+showResult('result');
+}
+</script>
+</body>
+</html>

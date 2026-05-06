@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3481664153679424" crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PMI Calculator — MortgagesCalc</title>
+<meta name="description" content="Calculate monthly Private Mortgage Insurance and when you can cancel it.">
+<link rel="canonical" href="https://mortgagescalc.net/tools/pmi.html">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header__inner">
+    <a href="/" class="logo">🏠 Mortgages<span>Calc</span></a>
+    <nav><ul class="nav-links">
+      <li><a href="/#payment">Payment</a></li>
+      <li><a href="/#afford">Affordability</a></li>
+      <li><a href="/#refi">Refinance</a></li>
+      <li><a href="/#costs">Costs</a></li>
+      <li><a href="/#equity">Equity</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+<nav class="breadcrumb"><div class="breadcrumb__inner"><a href="/">Home</a><span class="sep">›</span><a href="/#costs">Calculators</a><span class="sep">›</span>PMI Calculator</div></nav>
+<main class="calc-layout">
+  <div>
+    <div class="calc-card">
+      <h1>PMI Calculator</h1>
+      <p class="lede">Calculate monthly Private Mortgage Insurance and when you can cancel it.</p>
+      <div class="field-grid"><div class="field"><label for="price">Home Price ($)</label><input type="number" id="price" value="450000" step="1000"></div><div class="field"><label for="loan">Loan Amount ($)</label><input type="number" id="loan" value="405000" step="1000"></div></div>
+<div class="field-grid"><div class="field"><label for="rate">Interest Rate (%)</label><input type="number" id="rate" value="6.75" step="0.01"></div><div class="field"><label for="pmiRate">PMI Rate</label><select id="pmiRate"><option value="0.5">0.5% (Excellent credit)</option><option value="0.7">0.7% (Good)</option><option value="0.9">0.9% (Fair)</option><option value="1.2">1.2% (Lower credit)</option></select></div></div>
+      <button class="btn" onclick="calc()">Calculate</button>
+      <div id="errMsg" class="error-msg" style="display:none"></div>
+      <div class="result-box" id="result">
+        <h3>Monthly PMI</h3>
+        <div class="result-primary" id="primaryOut">—</div>
+        <div class="result-grid">
+<div class="result-item"><div class="label">Cancel Month</div><div class="val" id="out_cancelMonth">—</div></div>
+<div class="result-item"><div class="label">Total PMI Paid</div><div class="val" id="out_totalPMI">—</div></div>
+<div class="result-item"><div class="label">Current LTV</div><div class="val" id="out_currLTV">—</div></div>
+<div class="result-item"><div class="label">Equity Needed</div><div class="val" id="out_equityNeeded">—</div></div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="info-box">
+      <h3>How it works</h3>
+      <p>By federal law (Homeowners Protection Act of 1998), PMI on conforming loans is automatically removed when the loan reaches 78% LTV based on original schedule. You can also request removal at 80% LTV. FHA loans have different mortgage insurance rules.</p>
+    </div>
+    <div class="disclaimer">For informational purposes only. Not financial advice.</div>
+  </div>
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h4>Related Tools</h4>
+      <ul><li><a href="/tools/closing-costs.html">Closing Costs Calculator</a></li>
+<li><a href="/tools/property-tax.html">Property Tax Calculator</a></li>
+<li><a href="/tools/home-insurance.html">Home Insurance Estimator</a></li>
+<li><a href="/tools/piti.html">PITI Calculator</a></li></ul>
+    </div>
+    <div class="sidebar-card">
+      <h4>All Categories</h4>
+      <ul>
+        <li><a href="/#payment">💳 Payment</a></li>
+        <li><a href="/#afford">🏠 Affordability</a></li>
+        <li><a href="/#refi">🔄 Refinance</a></li>
+        <li><a href="/#costs">🧾 Costs &amp; Fees</a></li>
+        <li><a href="/#equity">📈 Equity</a></li>
+      </ul>
+    </div>
+  </aside>
+</main>
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <h4>MortgagesCalc</h4>
+      <p style="font-size:13px;color:#94A3B8">25 free mortgage tools for buyers, refinancers, and homeowners. Independent and ad-supported. No signup, no fees.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="/tools/monthly-payment.html">Monthly Payment</a></li>
+        <li><a href="/tools/affordability.html">Affordability</a></li>
+        <li><a href="/tools/refinance.html">Refinance</a></li>
+        <li><a href="/tools/closing-costs.html">Closing Costs</a></li>
+        <li><a href="/tools/rent-vs-buy.html">Rent vs Buy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="/#payment">Payment</a></li>
+        <li><a href="/#afford">Affordability</a></li>
+        <li><a href="/#refi">Refinance</a></li>
+        <li><a href="/#costs">Costs &amp; Fees</a></li>
+        <li><a href="/#equity">Equity</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 MortgagesCalc · For informational purposes only · Not financial advice</div>
+</footer>
+<script src="/js/common.js"></script>
+<script>
+function calc() {
+const price = getNum('price'), loan = getNum('loan'), rate = getNum('rate');
+const pRate = parseFloat(getSel('pmiRate'));
+if (!(price>0) || !(loan>0)) { showError('errMsg','Please enter valid values.'); return; }
+const ltv = (loan/price)*100;
+if (ltv <= 80) { showError('errMsg','LTV is at or below 80% — PMI not required.'); return; }
+clearError('errMsg');
+const monthlyPMI = (loan * pRate/100) / 12;
+const target = price * 0.80;
+const r = rate/100/12;
+const m = monthlyPayment(loan, rate, 360);
+let bal = loan, mo = 0;
+while (bal > target && mo < 360) {
+  const interest = bal*r;
+  bal -= (m - interest);
+  mo++;
+}
+const cancelMonth = mo;
+const totalPMI = monthlyPMI * cancelMonth;
+const equityNeeded = loan - target;
+document.getElementById('primaryOut').textContent = fmtMoney(monthlyPMI);
+document.getElementById('out_cancelMonth').textContent = `${cancelMonth} mo (${(cancelMonth/12).toFixed(1)} yr)`;
+document.getElementById('out_totalPMI').textContent = fmtMoneyRound(totalPMI);
+document.getElementById('out_currLTV').textContent = fmtPct(ltv, 1);
+document.getElementById('out_equityNeeded').textContent = fmtMoneyRound(equityNeeded);
+showResult('result');
+}
+</script>
+</body>
+</html>

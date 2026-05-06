@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3481664153679424" crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ARM vs Fixed — MortgagesCalc</title>
+<meta name="description" content="Compare an Adjustable Rate Mortgage to a fixed-rate loan over your stay horizon.">
+<link rel="canonical" href="https://mortgagescalc.net/tools/arm-vs-fixed.html">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header__inner">
+    <a href="/" class="logo">🏠 Mortgages<span>Calc</span></a>
+    <nav><ul class="nav-links">
+      <li><a href="/#payment">Payment</a></li>
+      <li><a href="/#afford">Affordability</a></li>
+      <li><a href="/#refi">Refinance</a></li>
+      <li><a href="/#costs">Costs</a></li>
+      <li><a href="/#equity">Equity</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+<nav class="breadcrumb"><div class="breadcrumb__inner"><a href="/">Home</a><span class="sep">›</span><a href="/#refi">Calculators</a><span class="sep">›</span>ARM vs Fixed</div></nav>
+<main class="calc-layout">
+  <div>
+    <div class="calc-card">
+      <h1>ARM vs Fixed</h1>
+      <p class="lede">Compare an Adjustable Rate Mortgage to a fixed-rate loan over your stay horizon.</p>
+      <div class="field-grid"><div class="field"><label for="loan">Loan Amount ($)</label><input type="number" id="loan" value="400000" step="1000"></div><div class="field"><label for="fixedRate">Fixed Rate (%)</label><input type="number" id="fixedRate" value="6.75" step="0.01"></div></div>
+<div class="field-grid"><div class="field"><label for="armRate">ARM Initial Rate (%)</label><input type="number" id="armRate" value="5.875" step="0.01"></div><div class="field"><label for="armPeriod">ARM Period</label><select id="armPeriod"><option value="3">3-Year</option><option value="5">5-Year</option><option value="7">7-Year</option><option value="10">10-Year</option></select></div></div>
+<div class="field-grid"><div class="field"><label for="armAfter">Rate After Adjustment (%)</label><input type="number" id="armAfter" value="7.5" step="0.01"></div><div class="field"><label for="stayYears">Years You Plan to Stay</label><input type="number" id="stayYears" value="7" step="1"></div></div>
+      <button class="btn" onclick="calc()">Calculate</button>
+      <div id="errMsg" class="error-msg" style="display:none"></div>
+      <div class="result-box" id="result">
+        <h3>Cost Difference</h3>
+        <div class="result-primary" id="primaryOut">—</div>
+        <div class="result-grid">
+<div class="result-item"><div class="label">Fixed Total</div><div class="val" id="out_fixedTotal">—</div></div>
+<div class="result-item"><div class="label">ARM Total</div><div class="val" id="out_armTotal">—</div></div>
+<div class="result-item"><div class="label">Fixed Payment</div><div class="val" id="out_fixedPmt">—</div></div>
+<div class="result-item"><div class="label">ARM Initial</div><div class="val" id="out_armPmt">—</div></div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="info-box">
+      <h3>How it works</h3>
+      <p>ARMs make sense when you'll move or refinance before the rate adjusts. Past the initial period, ARMs reset to a market index and can rise sharply. The 'rate after adjustment' here assumes a single representative rate — real ARMs have annual caps and a lifetime cap.</p>
+    </div>
+    <div class="disclaimer">For informational purposes only. Not financial advice.</div>
+  </div>
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h4>Related Tools</h4>
+      <ul><li><a href="/tools/refinance.html">Refinance Calculator</a></li>
+<li><a href="/tools/refi-breakeven.html">Refinance Break-Even</a></li>
+<li><a href="/tools/cash-out-refi.html">Cash-Out Refinance</a></li>
+<li><a href="/tools/rate-comparison.html">Rate Comparison</a></li></ul>
+    </div>
+    <div class="sidebar-card">
+      <h4>All Categories</h4>
+      <ul>
+        <li><a href="/#payment">💳 Payment</a></li>
+        <li><a href="/#afford">🏠 Affordability</a></li>
+        <li><a href="/#refi">🔄 Refinance</a></li>
+        <li><a href="/#costs">🧾 Costs &amp; Fees</a></li>
+        <li><a href="/#equity">📈 Equity</a></li>
+      </ul>
+    </div>
+  </aside>
+</main>
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <h4>MortgagesCalc</h4>
+      <p style="font-size:13px;color:#94A3B8">25 free mortgage tools for buyers, refinancers, and homeowners. Independent and ad-supported. No signup, no fees.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="/tools/monthly-payment.html">Monthly Payment</a></li>
+        <li><a href="/tools/affordability.html">Affordability</a></li>
+        <li><a href="/tools/refinance.html">Refinance</a></li>
+        <li><a href="/tools/closing-costs.html">Closing Costs</a></li>
+        <li><a href="/tools/rent-vs-buy.html">Rent vs Buy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="/#payment">Payment</a></li>
+        <li><a href="/#afford">Affordability</a></li>
+        <li><a href="/#refi">Refinance</a></li>
+        <li><a href="/#costs">Costs &amp; Fees</a></li>
+        <li><a href="/#equity">Equity</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 MortgagesCalc · For informational purposes only · Not financial advice</div>
+</footer>
+<script src="/js/common.js"></script>
+<script>
+function calc() {
+const loan = getNum('loan'), fr = getNum('fixedRate'), ar = getNum('armRate'), aft = getNum('armAfter'), stay = getNum('stayYears');
+const armP = parseInt(getSel('armPeriod'));
+if (!(loan>0) || !(stay>0)) { showError('errMsg','Please enter valid values.'); return; }
+clearError('errMsg');
+const fixedM = monthlyPayment(loan, fr, 360);
+const armInitM = monthlyPayment(loan, ar, 360);
+// ARM cost over stay: initial period at armRate, remainder at aftRate
+const initMonths = Math.min(stay, armP) * 12;
+let bal = loan;
+const ri = ar/100/12;
+let armCost = 0;
+for (let k=0; k<initMonths; k++){
+  const interest = bal*ri;
+  bal -= (armInitM - interest);
+  armCost += armInitM;
+}
+if (stay > armP) {
+  const remMonths = (stay - armP)*12;
+  const remTermMonths = 360 - armP*12;
+  const newM = monthlyPayment(bal, aft, remTermMonths);
+  armCost += newM * remMonths;
+}
+const fixedCost = fixedM * stay * 12;
+const diff = armCost - fixedCost;
+const fixedWins = diff > 0;
+document.getElementById('primaryOut').textContent = (fixedWins ? 'Fixed wins by ' : 'ARM wins by ') + fmtMoneyRound(Math.abs(diff));
+document.getElementById('out_fixedTotal').textContent = fmtMoneyRound(fixedCost);
+document.getElementById('out_armTotal').textContent = fmtMoneyRound(armCost);
+document.getElementById('out_fixedPmt').textContent = fmtMoney(fixedM);
+document.getElementById('out_armPmt').textContent = fmtMoney(armInitM);
+showResult('result');
+}
+</script>
+</body>
+</html>

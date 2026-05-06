@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3481664153679424" crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home Affordability — MortgagesCalc</title>
+<meta name="description" content="How much house can you afford based on income and the 28% rule?">
+<link rel="canonical" href="https://mortgagescalc.net/tools/affordability.html">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header__inner">
+    <a href="/" class="logo">🏠 Mortgages<span>Calc</span></a>
+    <nav><ul class="nav-links">
+      <li><a href="/#payment">Payment</a></li>
+      <li><a href="/#afford">Affordability</a></li>
+      <li><a href="/#refi">Refinance</a></li>
+      <li><a href="/#costs">Costs</a></li>
+      <li><a href="/#equity">Equity</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+<nav class="breadcrumb"><div class="breadcrumb__inner"><a href="/">Home</a><span class="sep">›</span><a href="/#afford">Calculators</a><span class="sep">›</span>Home Affordability</div></nav>
+<main class="calc-layout">
+  <div>
+    <div class="calc-card">
+      <h1>Home Affordability</h1>
+      <p class="lede">How much house can you afford based on income and the 28% rule?</p>
+      <div class="field-grid"><div class="field"><label for="income">Annual Income ($)</label><input type="number" id="income" value="95000" step="1000"></div><div class="field"><label for="debts">Monthly Debts ($)</label><input type="number" id="debts" value="500" step="50"></div></div>
+<div class="field-grid"><div class="field"><label for="down">Down Payment ($)</label><input type="number" id="down" value="60000" step="1000"></div><div class="field"><label for="rate">Interest Rate (%)</label><input type="number" id="rate" value="6.75" step="0.01"></div></div>
+<div class="field-grid"><div class="field"><label for="term">Loan Term</label><select id="term"><option value="360">30 Years</option><option value="240">20 Years</option><option value="180">15 Years</option></select></div><div class="field"><label for="taxIns">Monthly Tax + Insurance ($)</label><input type="number" id="taxIns" value="500" step="50"></div></div>
+      <button class="btn" onclick="calc()">Calculate</button>
+      <div id="errMsg" class="error-msg" style="display:none"></div>
+      <div class="result-box" id="result">
+        <h3>Max Home Price</h3>
+        <div class="result-primary" id="primaryOut">—</div>
+        <div class="result-grid">
+<div class="result-item"><div class="label">Max Monthly P&I</div><div class="val" id="out_maxPI">—</div></div>
+<div class="result-item"><div class="label">Max Loan</div><div class="val" id="out_maxLoan">—</div></div>
+<div class="result-item"><div class="label">Back-End DTI</div><div class="val" id="out_backDTI">—</div></div>
+<div class="result-item"><div class="label">Monthly Income</div><div class="val" id="out_monthlyInc">—</div></div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="info-box">
+      <h3>How it works</h3>
+      <p>The <strong>28% rule</strong> says housing costs (PITI) should not exceed 28% of gross monthly income. The <strong>36% rule</strong> says total debts (housing + other monthly obligations) should not exceed 36%. These are conservative guides, not hard limits.</p>
+    </div>
+    <div class="disclaimer">For informational purposes only. Not financial advice.</div>
+  </div>
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h4>Related Tools</h4>
+      <ul><li><a href="/tools/dti.html">DTI Ratio Calculator</a></li>
+<li><a href="/tools/max-loan.html">Maximum Loan Amount</a></li>
+<li><a href="/tools/down-payment.html">Down Payment Calculator</a></li>
+<li><a href="/tools/income-required.html">Income Required Calculator</a></li></ul>
+    </div>
+    <div class="sidebar-card">
+      <h4>All Categories</h4>
+      <ul>
+        <li><a href="/#payment">💳 Payment</a></li>
+        <li><a href="/#afford">🏠 Affordability</a></li>
+        <li><a href="/#refi">🔄 Refinance</a></li>
+        <li><a href="/#costs">🧾 Costs &amp; Fees</a></li>
+        <li><a href="/#equity">📈 Equity</a></li>
+      </ul>
+    </div>
+  </aside>
+</main>
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <h4>MortgagesCalc</h4>
+      <p style="font-size:13px;color:#94A3B8">25 free mortgage tools for buyers, refinancers, and homeowners. Independent and ad-supported. No signup, no fees.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="/tools/monthly-payment.html">Monthly Payment</a></li>
+        <li><a href="/tools/affordability.html">Affordability</a></li>
+        <li><a href="/tools/refinance.html">Refinance</a></li>
+        <li><a href="/tools/closing-costs.html">Closing Costs</a></li>
+        <li><a href="/tools/rent-vs-buy.html">Rent vs Buy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="/#payment">Payment</a></li>
+        <li><a href="/#afford">Affordability</a></li>
+        <li><a href="/#refi">Refinance</a></li>
+        <li><a href="/#costs">Costs &amp; Fees</a></li>
+        <li><a href="/#equity">Equity</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 MortgagesCalc · For informational purposes only · Not financial advice</div>
+</footer>
+<script src="/js/common.js"></script>
+<script>
+function calc() {
+const income = getNum('income'), debts = getNum('debts')||0, down = getNum('down')||0, rate = getNum('rate'), taxIns = getNum('taxIns')||0;
+const months = parseInt(getSel('term'));
+if (!(income>0) || !(rate>=0)) { showError('errMsg','Please enter valid income and rate.'); return; }
+clearError('errMsg');
+const monthlyInc = income/12;
+const maxPITI = monthlyInc * 0.28;
+const maxPI = Math.max(0, maxPITI - taxIns);
+const r = rate/100/12;
+const f = Math.pow(1+r, months);
+const maxLoan = (rate>0) ? maxPI * (f-1) / (r*f) : maxPI * months;
+const maxPrice = maxLoan + down;
+const backDTI = ((maxPI + taxIns + debts) / monthlyInc) * 100;
+document.getElementById('primaryOut').textContent = fmtMoneyRound(maxPrice);
+document.getElementById('out_maxPI').textContent = fmtMoneyRound(maxPI);
+document.getElementById('out_maxLoan').textContent = fmtMoneyRound(maxLoan);
+document.getElementById('out_backDTI').textContent = fmtPct(backDTI, 1);
+document.getElementById('out_monthlyInc').textContent = fmtMoneyRound(monthlyInc);
+showResult('result');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3481664153679424" crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Refinance Calculator — MortgagesCalc</title>
+<meta name="description" content="Should you refinance? Compare your current loan to a new one.">
+<link rel="canonical" href="https://mortgagescalc.net/tools/refinance.html">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header__inner">
+    <a href="/" class="logo">🏠 Mortgages<span>Calc</span></a>
+    <nav><ul class="nav-links">
+      <li><a href="/#payment">Payment</a></li>
+      <li><a href="/#afford">Affordability</a></li>
+      <li><a href="/#refi">Refinance</a></li>
+      <li><a href="/#costs">Costs</a></li>
+      <li><a href="/#equity">Equity</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+<nav class="breadcrumb"><div class="breadcrumb__inner"><a href="/">Home</a><span class="sep">›</span><a href="/#refi">Calculators</a><span class="sep">›</span>Refinance Calculator</div></nav>
+<main class="calc-layout">
+  <div>
+    <div class="calc-card">
+      <h1>Refinance Calculator</h1>
+      <p class="lede">Should you refinance? Compare your current loan to a new one.</p>
+      <div class="field-grid"><div class="field"><label for="bal">Current Balance ($)</label><input type="number" id="bal" value="280000" step="1000"></div><div class="field"><label for="oldRate">Current Rate (%)</label><input type="number" id="oldRate" value="7.5" step="0.01"></div></div>
+<div class="field-grid"><div class="field"><label for="remMonths">Remaining Months</label><input type="number" id="remMonths" value="300" step="1"></div><div class="field"><label for="newRate">New Rate (%)</label><input type="number" id="newRate" value="6.25" step="0.01"></div></div>
+<div class="field-grid"><div class="field"><label for="newTerm">New Term</label><select id="newTerm"><option value="360">30 Years</option><option value="240">20 Years</option><option value="180">15 Years</option><option value="120">10 Years</option></select></div><div class="field"><label for="costs">Closing Costs ($)</label><input type="number" id="costs" value="4500" step="100"></div></div>
+      <button class="btn" onclick="calc()">Calculate</button>
+      <div id="errMsg" class="error-msg" style="display:none"></div>
+      <div class="result-box" id="result">
+        <h3>Monthly Savings</h3>
+        <div class="result-primary" id="primaryOut">—</div>
+        <div class="result-grid">
+<div class="result-item"><div class="label">Current Payment</div><div class="val" id="out_oldPmt">—</div></div>
+<div class="result-item"><div class="label">New Payment</div><div class="val" id="out_newPmt">—</div></div>
+<div class="result-item"><div class="label">Break-Even</div><div class="val" id="out_breakEven">—</div></div>
+<div class="result-item"><div class="label">Lifetime Savings</div><div class="val" id="out_lifeSavings">—</div></div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="info-box">
+      <h3>How it works</h3>
+      <p>Refinancing makes sense if you'll stay long enough to recover the closing costs and the rate drop is meaningful (typically 0.75%+ for it to be worthwhile after fees). Be cautious about resetting the term — extending a 15-year remaining term back to 30 years can erase total savings.</p>
+    </div>
+    <div class="disclaimer">For informational purposes only. Not financial advice.</div>
+  </div>
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h4>Related Tools</h4>
+      <ul><li><a href="/tools/refi-breakeven.html">Refinance Break-Even</a></li>
+<li><a href="/tools/cash-out-refi.html">Cash-Out Refinance</a></li>
+<li><a href="/tools/rate-comparison.html">Rate Comparison</a></li>
+<li><a href="/tools/arm-vs-fixed.html">ARM vs Fixed</a></li></ul>
+    </div>
+    <div class="sidebar-card">
+      <h4>All Categories</h4>
+      <ul>
+        <li><a href="/#payment">💳 Payment</a></li>
+        <li><a href="/#afford">🏠 Affordability</a></li>
+        <li><a href="/#refi">🔄 Refinance</a></li>
+        <li><a href="/#costs">🧾 Costs &amp; Fees</a></li>
+        <li><a href="/#equity">📈 Equity</a></li>
+      </ul>
+    </div>
+  </aside>
+</main>
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <h4>MortgagesCalc</h4>
+      <p style="font-size:13px;color:#94A3B8">25 free mortgage tools for buyers, refinancers, and homeowners. Independent and ad-supported. No signup, no fees.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="/tools/monthly-payment.html">Monthly Payment</a></li>
+        <li><a href="/tools/affordability.html">Affordability</a></li>
+        <li><a href="/tools/refinance.html">Refinance</a></li>
+        <li><a href="/tools/closing-costs.html">Closing Costs</a></li>
+        <li><a href="/tools/rent-vs-buy.html">Rent vs Buy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="/#payment">Payment</a></li>
+        <li><a href="/#afford">Affordability</a></li>
+        <li><a href="/#refi">Refinance</a></li>
+        <li><a href="/#costs">Costs &amp; Fees</a></li>
+        <li><a href="/#equity">Equity</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 MortgagesCalc · For informational purposes only · Not financial advice</div>
+</footer>
+<script src="/js/common.js"></script>
+<script>
+function calc() {
+const bal = getNum('bal'), oldRate = getNum('oldRate'), remMonths = getNum('remMonths'), newRate = getNum('newRate'), costs = getNum('costs')||0;
+const newMonths = parseInt(getSel('newTerm'));
+if (!(bal>0) || !(oldRate>=0) || !(newRate>=0) || !(remMonths>0)) { showError('errMsg','Please enter valid values.'); return; }
+clearError('errMsg');
+const oldM = monthlyPayment(bal, oldRate, remMonths);
+const newM = monthlyPayment(bal, newRate, newMonths);
+const monthlySavings = oldM - newM;
+const breakEven = monthlySavings > 0 ? Math.ceil(costs / monthlySavings) : NaN;
+const oldTotal = oldM * remMonths;
+const newTotal = newM * newMonths + costs;
+const lifeSavings = oldTotal - newTotal;
+document.getElementById('primaryOut').textContent = fmtMoney(monthlySavings);
+document.getElementById('out_oldPmt').textContent = fmtMoney(oldM);
+document.getElementById('out_newPmt').textContent = fmtMoney(newM);
+document.getElementById('out_breakEven').textContent = isFinite(breakEven) ? `${breakEven} mo` : 'Never';
+const ls = document.getElementById('out_lifeSavings');
+ls.textContent = fmtMoneyRound(lifeSavings);
+ls.className = 'val ' + (lifeSavings >= 0 ? 'green' : 'red');
+showResult('result');
+}
+</script>
+</body>
+</html>

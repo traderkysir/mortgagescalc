@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3481664153679424" crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Income Required Calculator — MortgagesCalc</title>
+<meta name="description" content="Estimate the income needed to qualify for a target home price.">
+<link rel="canonical" href="https://mortgagescalc.net/tools/income-required.html">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header__inner">
+    <a href="/" class="logo">🏠 Mortgages<span>Calc</span></a>
+    <nav><ul class="nav-links">
+      <li><a href="/#payment">Payment</a></li>
+      <li><a href="/#afford">Affordability</a></li>
+      <li><a href="/#refi">Refinance</a></li>
+      <li><a href="/#costs">Costs</a></li>
+      <li><a href="/#equity">Equity</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+<nav class="breadcrumb"><div class="breadcrumb__inner"><a href="/">Home</a><span class="sep">›</span><a href="/#afford">Calculators</a><span class="sep">›</span>Income Required Calculator</div></nav>
+<main class="calc-layout">
+  <div>
+    <div class="calc-card">
+      <h1>Income Required Calculator</h1>
+      <p class="lede">Estimate the income needed to qualify for a target home price.</p>
+      <div class="field-grid"><div class="field"><label for="price">Home Price ($)</label><input type="number" id="price" value="500000" step="1000"></div><div class="field"><label for="down">Down Payment ($)</label><input type="number" id="down" value="100000" step="1000"></div></div>
+<div class="field-grid"><div class="field"><label for="rate">Interest Rate (%)</label><input type="number" id="rate" value="6.75" step="0.01"></div><div class="field"><label for="term">Loan Term</label><select id="term"><option value="360">30 Years</option><option value="240">20 Years</option><option value="180">15 Years</option></select></div></div>
+<div class="field-grid"><div class="field"><label for="taxIns">Monthly Tax + Insurance ($)</label><input type="number" id="taxIns" value="550" step="50"></div><div class="field"><label for="debts">Other Monthly Debts ($)</label><input type="number" id="debts" value="500" step="50"></div></div>
+      <button class="btn" onclick="calc()">Calculate</button>
+      <div id="errMsg" class="error-msg" style="display:none"></div>
+      <div class="result-box" id="result">
+        <h3>Annual Income Required</h3>
+        <div class="result-primary" id="primaryOut">—</div>
+        <div class="result-grid">
+<div class="result-item"><div class="label">Monthly P&I</div><div class="val" id="out_monthlyPI">—</div></div>
+<div class="result-item"><div class="label">Total Housing</div><div class="val" id="out_totalHousing">—</div></div>
+<div class="result-item"><div class="label">Required (28% rule)</div><div class="val" id="out_inc28">—</div></div>
+<div class="result-item"><div class="label">Required (36% rule)</div><div class="val" id="out_inc36">—</div></div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="info-box">
+      <h3>How it works</h3>
+      <p>This calculator returns the higher of the 28% and 36% income thresholds — that's the binding constraint. If you have significant other debts, the 36% rule usually dominates.</p>
+    </div>
+    <div class="disclaimer">For informational purposes only. Not financial advice.</div>
+  </div>
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h4>Related Tools</h4>
+      <ul><li><a href="/tools/affordability.html">Home Affordability</a></li>
+<li><a href="/tools/dti.html">DTI Ratio Calculator</a></li>
+<li><a href="/tools/max-loan.html">Maximum Loan Amount</a></li>
+<li><a href="/tools/down-payment.html">Down Payment Calculator</a></li></ul>
+    </div>
+    <div class="sidebar-card">
+      <h4>All Categories</h4>
+      <ul>
+        <li><a href="/#payment">💳 Payment</a></li>
+        <li><a href="/#afford">🏠 Affordability</a></li>
+        <li><a href="/#refi">🔄 Refinance</a></li>
+        <li><a href="/#costs">🧾 Costs &amp; Fees</a></li>
+        <li><a href="/#equity">📈 Equity</a></li>
+      </ul>
+    </div>
+  </aside>
+</main>
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <h4>MortgagesCalc</h4>
+      <p style="font-size:13px;color:#94A3B8">25 free mortgage tools for buyers, refinancers, and homeowners. Independent and ad-supported. No signup, no fees.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="/tools/monthly-payment.html">Monthly Payment</a></li>
+        <li><a href="/tools/affordability.html">Affordability</a></li>
+        <li><a href="/tools/refinance.html">Refinance</a></li>
+        <li><a href="/tools/closing-costs.html">Closing Costs</a></li>
+        <li><a href="/tools/rent-vs-buy.html">Rent vs Buy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="/#payment">Payment</a></li>
+        <li><a href="/#afford">Affordability</a></li>
+        <li><a href="/#refi">Refinance</a></li>
+        <li><a href="/#costs">Costs &amp; Fees</a></li>
+        <li><a href="/#equity">Equity</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 MortgagesCalc · For informational purposes only · Not financial advice</div>
+</footer>
+<script src="/js/common.js"></script>
+<script>
+function calc() {
+const price = getNum('price'), down = getNum('down')||0, rate = getNum('rate'), taxIns = getNum('taxIns')||0, debts = getNum('debts')||0;
+const months = parseInt(getSel('term'));
+if (!(price>0) || !(rate>=0)) { showError('errMsg','Please enter valid price and rate.'); return; }
+clearError('errMsg');
+const loan = price - down;
+const pi = monthlyPayment(loan, rate, months);
+const housing = pi + taxIns;
+const inc28 = (housing / 0.28) * 12;
+const inc36 = ((housing + debts) / 0.36) * 12;
+const required = Math.max(inc28, inc36);
+document.getElementById('primaryOut').textContent = fmtMoneyRound(required);
+document.getElementById('out_monthlyPI').textContent = fmtMoney(pi);
+document.getElementById('out_totalHousing').textContent = fmtMoneyRound(housing);
+document.getElementById('out_inc28').textContent = fmtMoneyRound(inc28);
+document.getElementById('out_inc36').textContent = fmtMoneyRound(inc36);
+showResult('result');
+}
+</script>
+</body>
+</html>

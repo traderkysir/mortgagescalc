@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3481664153679424" crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cash-Out Refinance — MortgagesCalc</title>
+<meta name="description" content="Refinance and pull cash from your home equity in one step.">
+<link rel="canonical" href="https://mortgagescalc.net/tools/cash-out-refi.html">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header__inner">
+    <a href="/" class="logo">🏠 Mortgages<span>Calc</span></a>
+    <nav><ul class="nav-links">
+      <li><a href="/#payment">Payment</a></li>
+      <li><a href="/#afford">Affordability</a></li>
+      <li><a href="/#refi">Refinance</a></li>
+      <li><a href="/#costs">Costs</a></li>
+      <li><a href="/#equity">Equity</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+<nav class="breadcrumb"><div class="breadcrumb__inner"><a href="/">Home</a><span class="sep">›</span><a href="/#refi">Calculators</a><span class="sep">›</span>Cash-Out Refinance</div></nav>
+<main class="calc-layout">
+  <div>
+    <div class="calc-card">
+      <h1>Cash-Out Refinance</h1>
+      <p class="lede">Refinance and pull cash from your home equity in one step.</p>
+      <div class="field-grid"><div class="field"><label for="value">Home Value ($)</label><input type="number" id="value" value="525000" step="1000"></div><div class="field"><label for="bal">Current Loan Balance ($)</label><input type="number" id="bal" value="260000" step="1000"></div></div>
+<div class="field-grid"><div class="field"><label for="cashOut">Cash to Take Out ($)</label><input type="number" id="cashOut" value="50000" step="1000"></div><div class="field"><label for="rate">New Rate (%)</label><input type="number" id="rate" value="6.5" step="0.01"></div></div>
+<div class="field"><label for="term">New Term</label><select id="term"><option value="360">30 Years</option><option value="240">20 Years</option><option value="180">15 Years</option></select></div>
+      <button class="btn" onclick="calc()">Calculate</button>
+      <div id="errMsg" class="error-msg" style="display:none"></div>
+      <div class="result-box" id="result">
+        <h3>New Monthly Payment</h3>
+        <div class="result-primary" id="primaryOut">—</div>
+        <div class="result-grid">
+<div class="result-item"><div class="label">New Loan Amount</div><div class="val" id="out_newLoan">—</div></div>
+<div class="result-item"><div class="label">New LTV</div><div class="val" id="out_newLTV">—</div></div>
+<div class="result-item"><div class="label">Equity Remaining</div><div class="val" id="out_equityRem">—</div></div>
+<div class="result-item"><div class="label">Equity %</div><div class="val" id="out_equityPct">—</div></div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="info-box">
+      <h3>How it works</h3>
+      <p>Most lenders cap cash-out refinances at 80% loan-to-value (LTV). The cash you take out is added to your new loan balance. Use cash-out for high-ROI uses (debt consolidation at lower rate, home improvement) — not for depreciating assets.</p>
+    </div>
+    <div class="disclaimer">For informational purposes only. Not financial advice.</div>
+  </div>
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h4>Related Tools</h4>
+      <ul><li><a href="/tools/refinance.html">Refinance Calculator</a></li>
+<li><a href="/tools/refi-breakeven.html">Refinance Break-Even</a></li>
+<li><a href="/tools/rate-comparison.html">Rate Comparison</a></li>
+<li><a href="/tools/arm-vs-fixed.html">ARM vs Fixed</a></li></ul>
+    </div>
+    <div class="sidebar-card">
+      <h4>All Categories</h4>
+      <ul>
+        <li><a href="/#payment">💳 Payment</a></li>
+        <li><a href="/#afford">🏠 Affordability</a></li>
+        <li><a href="/#refi">🔄 Refinance</a></li>
+        <li><a href="/#costs">🧾 Costs &amp; Fees</a></li>
+        <li><a href="/#equity">📈 Equity</a></li>
+      </ul>
+    </div>
+  </aside>
+</main>
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <h4>MortgagesCalc</h4>
+      <p style="font-size:13px;color:#94A3B8">25 free mortgage tools for buyers, refinancers, and homeowners. Independent and ad-supported. No signup, no fees.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="/tools/monthly-payment.html">Monthly Payment</a></li>
+        <li><a href="/tools/affordability.html">Affordability</a></li>
+        <li><a href="/tools/refinance.html">Refinance</a></li>
+        <li><a href="/tools/closing-costs.html">Closing Costs</a></li>
+        <li><a href="/tools/rent-vs-buy.html">Rent vs Buy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="/#payment">Payment</a></li>
+        <li><a href="/#afford">Affordability</a></li>
+        <li><a href="/#refi">Refinance</a></li>
+        <li><a href="/#costs">Costs &amp; Fees</a></li>
+        <li><a href="/#equity">Equity</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 MortgagesCalc · For informational purposes only · Not financial advice</div>
+</footer>
+<script src="/js/common.js"></script>
+<script>
+function calc() {
+const value = getNum('value'), bal = getNum('bal'), cashOut = getNum('cashOut')||0, rate = getNum('rate');
+const months = parseInt(getSel('term'));
+if (!(value>0) || !(bal>=0)) { showError('errMsg','Please enter valid home value and balance.'); return; }
+const newLoan = bal + cashOut;
+const maxLoan = value * 0.80;
+if (newLoan > maxLoan) {
+  showError('errMsg', `New loan ${fmtMoneyRound(newLoan)} exceeds 80% LTV cap. Max available: ${fmtMoneyRound(maxLoan - bal)} cash-out.`);
+  return;
+}
+clearError('errMsg');
+const m = monthlyPayment(newLoan, rate, months);
+const newLTV = (newLoan/value)*100;
+const equityRem = value - newLoan;
+const equityPct = (equityRem/value)*100;
+document.getElementById('primaryOut').textContent = fmtMoney(m);
+document.getElementById('out_newLoan').textContent = fmtMoneyRound(newLoan);
+document.getElementById('out_newLTV').textContent = fmtPct(newLTV, 1);
+document.getElementById('out_equityRem').textContent = fmtMoneyRound(equityRem);
+document.getElementById('out_equityPct').textContent = fmtPct(equityPct, 1);
+showResult('result');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3481664153679424" crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PITI Calculator — MortgagesCalc</title>
+<meta name="description" content="Total monthly payment including Principal, Interest, Taxes, and Insurance.">
+<link rel="canonical" href="https://mortgagescalc.net/tools/piti.html">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header__inner">
+    <a href="/" class="logo">🏠 Mortgages<span>Calc</span></a>
+    <nav><ul class="nav-links">
+      <li><a href="/#payment">Payment</a></li>
+      <li><a href="/#afford">Affordability</a></li>
+      <li><a href="/#refi">Refinance</a></li>
+      <li><a href="/#costs">Costs</a></li>
+      <li><a href="/#equity">Equity</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+<nav class="breadcrumb"><div class="breadcrumb__inner"><a href="/">Home</a><span class="sep">›</span><a href="/#costs">Calculators</a><span class="sep">›</span>PITI Calculator</div></nav>
+<main class="calc-layout">
+  <div>
+    <div class="calc-card">
+      <h1>PITI Calculator</h1>
+      <p class="lede">Total monthly payment including Principal, Interest, Taxes, and Insurance.</p>
+      <div class="field-grid"><div class="field"><label for="price">Home Price ($)</label><input type="number" id="price" value="450000" step="1000"></div><div class="field"><label for="down">Down Payment ($)</label><input type="number" id="down" value="90000" step="1000"></div></div>
+<div class="field-grid"><div class="field"><label for="rate">Interest Rate (%)</label><input type="number" id="rate" value="6.75" step="0.01"></div><div class="field"><label for="term">Loan Term</label><select id="term"><option value="360">30 Years</option><option value="240">20 Years</option><option value="180">15 Years</option></select></div></div>
+<div class="field-grid"><div class="field"><label for="annTax">Annual Tax ($)</label><input type="number" id="annTax" value="5400" step="100"></div><div class="field"><label for="annIns">Annual Insurance ($)</label><input type="number" id="annIns" value="1500" step="100"></div></div>
+<div class="field-grid"><div class="field"><label for="pmi">Monthly PMI ($)</label><input type="number" id="pmi" value="0" step="10"></div><div class="field"><label for="hoa">Monthly HOA ($)</label><input type="number" id="hoa" value="0" step="10"></div></div>
+      <button class="btn" onclick="calc()">Calculate</button>
+      <div id="errMsg" class="error-msg" style="display:none"></div>
+      <div class="result-box" id="result">
+        <h3>Total PITI</h3>
+        <div class="result-primary" id="primaryOut">—</div>
+        <div class="result-grid">
+<div class="result-item"><div class="label">Monthly P&I</div><div class="val" id="out_pi">—</div></div>
+<div class="result-item"><div class="label">Tax/month</div><div class="val" id="out_tax">—</div></div>
+<div class="result-item"><div class="label">Insurance/month</div><div class="val" id="out_ins">—</div></div>
+<div class="result-item"><div class="label">PMI + HOA</div><div class="val" id="out_pmiHoa">—</div></div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="info-box">
+      <h3>How it works</h3>
+      <p>PITI is the standard measure of monthly housing cost. Lenders use PITI (not just P&I) when calculating your DTI ratio. If you have HOA dues or PMI, those count too — sometimes called PITIA or full housing payment.</p>
+    </div>
+    <div class="disclaimer">For informational purposes only. Not financial advice.</div>
+  </div>
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h4>Related Tools</h4>
+      <ul><li><a href="/tools/closing-costs.html">Closing Costs Calculator</a></li>
+<li><a href="/tools/pmi.html">PMI Calculator</a></li>
+<li><a href="/tools/property-tax.html">Property Tax Calculator</a></li>
+<li><a href="/tools/home-insurance.html">Home Insurance Estimator</a></li></ul>
+    </div>
+    <div class="sidebar-card">
+      <h4>All Categories</h4>
+      <ul>
+        <li><a href="/#payment">💳 Payment</a></li>
+        <li><a href="/#afford">🏠 Affordability</a></li>
+        <li><a href="/#refi">🔄 Refinance</a></li>
+        <li><a href="/#costs">🧾 Costs &amp; Fees</a></li>
+        <li><a href="/#equity">📈 Equity</a></li>
+      </ul>
+    </div>
+  </aside>
+</main>
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <h4>MortgagesCalc</h4>
+      <p style="font-size:13px;color:#94A3B8">25 free mortgage tools for buyers, refinancers, and homeowners. Independent and ad-supported. No signup, no fees.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="/tools/monthly-payment.html">Monthly Payment</a></li>
+        <li><a href="/tools/affordability.html">Affordability</a></li>
+        <li><a href="/tools/refinance.html">Refinance</a></li>
+        <li><a href="/tools/closing-costs.html">Closing Costs</a></li>
+        <li><a href="/tools/rent-vs-buy.html">Rent vs Buy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="/#payment">Payment</a></li>
+        <li><a href="/#afford">Affordability</a></li>
+        <li><a href="/#refi">Refinance</a></li>
+        <li><a href="/#costs">Costs &amp; Fees</a></li>
+        <li><a href="/#equity">Equity</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 MortgagesCalc · For informational purposes only · Not financial advice</div>
+</footer>
+<script src="/js/common.js"></script>
+<script>
+function calc() {
+const price = getNum('price'), down = getNum('down')||0, rate = getNum('rate');
+const months = parseInt(getSel('term'));
+const annTax = getNum('annTax')||0, annIns = getNum('annIns')||0;
+const pmi = getNum('pmi')||0, hoa = getNum('hoa')||0;
+if (!(price>0) || !(rate>=0)) { showError('errMsg','Please enter valid price and rate.'); return; }
+clearError('errMsg');
+const loan = price - down;
+const pi = monthlyPayment(loan, rate, months);
+const tax = annTax/12;
+const ins = annIns/12;
+const total = pi + tax + ins + pmi + hoa;
+document.getElementById('primaryOut').textContent = fmtMoney(total);
+document.getElementById('out_pi').textContent = fmtMoney(pi);
+document.getElementById('out_tax').textContent = fmtMoney(tax);
+document.getElementById('out_ins').textContent = fmtMoney(ins);
+document.getElementById('out_pmiHoa').textContent = fmtMoney(pmi + hoa);
+showResult('result');
+}
+</script>
+</body>
+</html>

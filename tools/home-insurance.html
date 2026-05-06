@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3481664153679424" crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home Insurance Estimator — MortgagesCalc</title>
+<meta name="description" content="Estimate annual homeowners insurance based on replacement cost and risk factors.">
+<link rel="canonical" href="https://mortgagescalc.net/tools/home-insurance.html">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header__inner">
+    <a href="/" class="logo">🏠 Mortgages<span>Calc</span></a>
+    <nav><ul class="nav-links">
+      <li><a href="/#payment">Payment</a></li>
+      <li><a href="/#afford">Affordability</a></li>
+      <li><a href="/#refi">Refinance</a></li>
+      <li><a href="/#costs">Costs</a></li>
+      <li><a href="/#equity">Equity</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+<nav class="breadcrumb"><div class="breadcrumb__inner"><a href="/">Home</a><span class="sep">›</span><a href="/#costs">Calculators</a><span class="sep">›</span>Home Insurance Estimator</div></nav>
+<main class="calc-layout">
+  <div>
+    <div class="calc-card">
+      <h1>Home Insurance Estimator</h1>
+      <p class="lede">Estimate annual homeowners insurance based on replacement cost and risk factors.</p>
+      <div class="field-grid"><div class="field"><label for="value">Home Replacement Cost ($)</label><input type="number" id="value" value="380000" step="1000"></div><div class="field"><label for="age">Home Age</label><select id="age"><option value="new">New (≤5 yr)</option><option value="5to20">5–20 yr</option><option value="20to40">20–40 yr</option><option value="40plus">40+ yr</option></select></div></div>
+<div class="field"><label for="risk">Risk Profile</label><select id="risk"><option value="low">Low risk area</option><option value="avg">Average</option><option value="elevated">Elevated</option><option value="high">High (coastal/wildfire)</option></select></div>
+      <button class="btn" onclick="calc()">Calculate</button>
+      <div id="errMsg" class="error-msg" style="display:none"></div>
+      <div class="result-box" id="result">
+        <h3>Annual Premium</h3>
+        <div class="result-primary" id="primaryOut">—</div>
+        <div class="result-grid">
+<div class="result-item"><div class="label">Monthly Escrow</div><div class="val" id="out_monthlyEsc">—</div></div>
+<div class="result-item"><div class="label">Low Estimate</div><div class="val" id="out_low">—</div></div>
+<div class="result-item"><div class="label">High Estimate</div><div class="val" id="out_high">—</div></div>
+<div class="result-item"><div class="label">Rate per $1k</div><div class="val" id="out_ratePer1k">—</div></div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="info-box">
+      <h3>How it works</h3>
+      <p>Replacement cost ≠ market value. Replacement is what it'd cost to rebuild the structure. Coastal areas and wildfire-prone regions can pay 2–4× the national average. This is an estimate — get real quotes from carriers.</p>
+    </div>
+    <div class="disclaimer">For informational purposes only. Not financial advice.</div>
+  </div>
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h4>Related Tools</h4>
+      <ul><li><a href="/tools/closing-costs.html">Closing Costs Calculator</a></li>
+<li><a href="/tools/pmi.html">PMI Calculator</a></li>
+<li><a href="/tools/property-tax.html">Property Tax Calculator</a></li>
+<li><a href="/tools/piti.html">PITI Calculator</a></li></ul>
+    </div>
+    <div class="sidebar-card">
+      <h4>All Categories</h4>
+      <ul>
+        <li><a href="/#payment">💳 Payment</a></li>
+        <li><a href="/#afford">🏠 Affordability</a></li>
+        <li><a href="/#refi">🔄 Refinance</a></li>
+        <li><a href="/#costs">🧾 Costs &amp; Fees</a></li>
+        <li><a href="/#equity">📈 Equity</a></li>
+      </ul>
+    </div>
+  </aside>
+</main>
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <h4>MortgagesCalc</h4>
+      <p style="font-size:13px;color:#94A3B8">25 free mortgage tools for buyers, refinancers, and homeowners. Independent and ad-supported. No signup, no fees.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="/tools/monthly-payment.html">Monthly Payment</a></li>
+        <li><a href="/tools/affordability.html">Affordability</a></li>
+        <li><a href="/tools/refinance.html">Refinance</a></li>
+        <li><a href="/tools/closing-costs.html">Closing Costs</a></li>
+        <li><a href="/tools/rent-vs-buy.html">Rent vs Buy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="/#payment">Payment</a></li>
+        <li><a href="/#afford">Affordability</a></li>
+        <li><a href="/#refi">Refinance</a></li>
+        <li><a href="/#costs">Costs &amp; Fees</a></li>
+        <li><a href="/#equity">Equity</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 MortgagesCalc · For informational purposes only · Not financial advice</div>
+</footer>
+<script src="/js/common.js"></script>
+<script>
+function calc() {
+const value = getNum('value');
+if (!(value>0)) { showError('errMsg','Please enter valid replacement cost.'); return; }
+clearError('errMsg');
+const ageF = { new:0.85, '5to20':1.0, '20to40':1.20, '40plus':1.40 }[getSel('age')];
+const riskF = { low:0.85, avg:1.0, elevated:1.30, high:1.75 }[getSel('risk')];
+const annual = value * 0.0035 * ageF * riskF;
+const monthly = annual/12;
+const low = annual * 0.75;
+const high = annual * 1.35;
+document.getElementById('primaryOut').textContent = fmtMoneyRound(annual);
+document.getElementById('out_monthlyEsc').textContent = fmtMoney(monthly);
+document.getElementById('out_low').textContent = fmtMoneyRound(low);
+document.getElementById('out_high').textContent = fmtMoneyRound(high);
+document.getElementById('out_ratePer1k').textContent = fmtMoney((annual/value)*1000);
+showResult('result');
+}
+</script>
+</body>
+</html>

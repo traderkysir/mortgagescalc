@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3481664153679424" crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LTV Calculator — MortgagesCalc</title>
+<meta name="description" content="Loan-to-Value ratio — your equity as a percentage of home value.">
+<link rel="canonical" href="https://mortgagescalc.net/tools/ltv.html">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header__inner">
+    <a href="/" class="logo">🏠 Mortgages<span>Calc</span></a>
+    <nav><ul class="nav-links">
+      <li><a href="/#payment">Payment</a></li>
+      <li><a href="/#afford">Affordability</a></li>
+      <li><a href="/#refi">Refinance</a></li>
+      <li><a href="/#costs">Costs</a></li>
+      <li><a href="/#equity">Equity</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+<nav class="breadcrumb"><div class="breadcrumb__inner"><a href="/">Home</a><span class="sep">›</span><a href="/#equity">Calculators</a><span class="sep">›</span>LTV Calculator</div></nav>
+<main class="calc-layout">
+  <div>
+    <div class="calc-card">
+      <h1>LTV Calculator</h1>
+      <p class="lede">Loan-to-Value ratio — your equity as a percentage of home value.</p>
+      <div class="field-grid"><div class="field"><label for="value">Home Value ($)</label><input type="number" id="value" value="450000" step="1000"></div><div class="field"><label for="loan">Loan Amount ($)</label><input type="number" id="loan" value="360000" step="1000"></div></div>
+      <button class="btn" onclick="calc()">Calculate</button>
+      <div id="errMsg" class="error-msg" style="display:none"></div>
+      <div class="result-box" id="result">
+        <h3>LTV Ratio</h3>
+        <div class="result-primary" id="primaryOut">—</div>
+        <div class="result-grid">
+<div class="result-item"><div class="label">Equity $</div><div class="val" id="out_equityDol">—</div></div>
+<div class="result-item"><div class="label">Equity %</div><div class="val" id="out_equityPct">—</div></div>
+<div class="result-item"><div class="label">PMI Required</div><div class="val" id="out_pmiReq">—</div></div>
+<div class="result-item"><div class="label">To Reach 80% LTV</div><div class="val" id="out_toReach80">—</div></div>
+<div class="result-item"><div class="label">Rate Tier</div><div class="val" id="out_rateTier">—</div></div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="info-box">
+      <h3>How it works</h3>
+      <p>LTV affects both rate and PMI. Lenders price loans in tiers — typically 60%, 70%, 80%, 90%, 95% — with the lowest rates at lowest LTVs. Above 80% LTV, you'll usually need to pay PMI on conventional loans.</p>
+    </div>
+    <div class="disclaimer">For informational purposes only. Not financial advice.</div>
+  </div>
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h4>Related Tools</h4>
+      <ul><li><a href="/tools/loan-balance.html">Loan Balance Calculator</a></li>
+<li><a href="/tools/equity.html">Home Equity Calculator</a></li>
+<li><a href="/tools/rent-vs-buy.html">Rent vs Buy Calculator</a></li>
+<li><a href="/tools/monthly-payment.html">Monthly Mortgage Payment</a></li></ul>
+    </div>
+    <div class="sidebar-card">
+      <h4>All Categories</h4>
+      <ul>
+        <li><a href="/#payment">💳 Payment</a></li>
+        <li><a href="/#afford">🏠 Affordability</a></li>
+        <li><a href="/#refi">🔄 Refinance</a></li>
+        <li><a href="/#costs">🧾 Costs &amp; Fees</a></li>
+        <li><a href="/#equity">📈 Equity</a></li>
+      </ul>
+    </div>
+  </aside>
+</main>
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <h4>MortgagesCalc</h4>
+      <p style="font-size:13px;color:#94A3B8">25 free mortgage tools for buyers, refinancers, and homeowners. Independent and ad-supported. No signup, no fees.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="/tools/monthly-payment.html">Monthly Payment</a></li>
+        <li><a href="/tools/affordability.html">Affordability</a></li>
+        <li><a href="/tools/refinance.html">Refinance</a></li>
+        <li><a href="/tools/closing-costs.html">Closing Costs</a></li>
+        <li><a href="/tools/rent-vs-buy.html">Rent vs Buy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="/#payment">Payment</a></li>
+        <li><a href="/#afford">Affordability</a></li>
+        <li><a href="/#refi">Refinance</a></li>
+        <li><a href="/#costs">Costs &amp; Fees</a></li>
+        <li><a href="/#equity">Equity</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 MortgagesCalc · For informational purposes only · Not financial advice</div>
+</footer>
+<script src="/js/common.js"></script>
+<script>
+function calc() {
+const value = getNum('value'), loan = getNum('loan');
+if (!(value>0) || !(loan>=0)) { showError('errMsg','Please enter valid values.'); return; }
+clearError('errMsg');
+const ltv = (loan/value)*100;
+const equityDol = value - loan;
+const equityPct = (equityDol/value)*100;
+const toReach80 = Math.max(0, loan - value*0.80);
+let tier;
+if (ltv <= 60) tier='Best';
+else if (ltv <= 70) tier='Excellent';
+else if (ltv <= 80) tier='Good';
+else if (ltv <= 90) tier='Standard';
+else if (ltv <= 95) tier='Higher';
+else tier='Highest';
+document.getElementById('primaryOut').textContent = fmtPct(ltv, 1);
+document.getElementById('out_equityDol').textContent = fmtMoneyRound(equityDol);
+document.getElementById('out_equityPct').textContent = fmtPct(equityPct, 1);
+document.getElementById('out_pmiReq').textContent = ltv > 80 ? 'Yes' : 'No';
+document.getElementById('out_toReach80').textContent = fmtMoneyRound(toReach80);
+document.getElementById('out_rateTier').textContent = tier;
+showResult('result');
+}
+</script>
+</body>
+</html>

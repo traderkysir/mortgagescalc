@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3481664153679424" crossorigin="anonymous"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>15 vs 30 Year Comparison — MortgagesCalc</title>
+<meta name="description" content="Compare the total cost and monthly burden of a 15-year vs 30-year mortgage.">
+<link rel="canonical" href="https://mortgagescalc.net/tools/15-vs-30.html">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="header">
+  <div class="header__inner">
+    <a href="/" class="logo">🏠 Mortgages<span>Calc</span></a>
+    <nav><ul class="nav-links">
+      <li><a href="/#payment">Payment</a></li>
+      <li><a href="/#afford">Affordability</a></li>
+      <li><a href="/#refi">Refinance</a></li>
+      <li><a href="/#costs">Costs</a></li>
+      <li><a href="/#equity">Equity</a></li>
+      <li><a href="/about.html">About</a></li>
+    </ul></nav>
+  </div>
+</header>
+<nav class="breadcrumb"><div class="breadcrumb__inner"><a href="/">Home</a><span class="sep">›</span><a href="/#payment">Calculators</a><span class="sep">›</span>15 vs 30 Year Comparison</div></nav>
+<main class="calc-layout">
+  <div>
+    <div class="calc-card">
+      <h1>15 vs 30 Year Comparison</h1>
+      <p class="lede">Compare the total cost and monthly burden of a 15-year vs 30-year mortgage.</p>
+      <div class="field-grid"><div class="field"><label for="loan">Loan Amount ($)</label><input type="number" id="loan" value="360000" step="1000"></div><div class="field"><label for="rate30">30-Year Rate (%)</label><input type="number" id="rate30" value="6.75" step="0.01"></div></div>
+<div class="field"><label for="rate15">15-Year Rate (%)</label><input type="number" id="rate15" value="6.10" step="0.01"></div>
+      <button class="btn" onclick="calc()">Calculate</button>
+      <div id="errMsg" class="error-msg" style="display:none"></div>
+      <div class="result-box" id="result">
+        <h3>Interest Saved with 15-Year</h3>
+        <div class="result-primary" id="primaryOut">—</div>
+        <div class="result-grid">
+<div class="result-item"><div class="label">Extra Monthly Cost (15yr)</div><div class="val" id="out_extraMonthly">—</div></div>
+        </div>
+        
+<div class="compare-grid">
+  <div class="compare-card" id="cmp30"><h4>30-Year Mortgage</h4><div class="big" id="pmt30">—</div><div class="sub">Monthly P&I</div><div style="margin-top:10px;font-size:13px;color:var(--muted)">Total interest: <span id="int30">—</span></div></div>
+  <div class="compare-card" id="cmp15"><h4>15-Year Mortgage</h4><div class="big" id="pmt15">—</div><div class="sub">Monthly P&I</div><div style="margin-top:10px;font-size:13px;color:var(--muted)">Total interest: <span id="int15">—</span></div></div>
+</div>
+      </div>
+    </div>
+    <div class="info-box">
+      <h3>How it works</h3>
+      <p>15-year mortgages typically come with lower interest rates (~50–75 bps less than 30-year) and let you pay roughly half as much total interest. The trade-off is a significantly higher monthly payment.</p>
+    </div>
+    <div class="disclaimer">For informational purposes only. Not financial advice.</div>
+  </div>
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <h4>Related Tools</h4>
+      <ul><li><a href="/tools/monthly-payment.html">Monthly Mortgage Payment</a></li>
+<li><a href="/tools/amortization.html">Amortization Schedule</a></li>
+<li><a href="/tools/payoff.html">Mortgage Payoff Calculator</a></li>
+<li><a href="/tools/biweekly.html">Bi-Weekly Payment Calculator</a></li></ul>
+    </div>
+    <div class="sidebar-card">
+      <h4>All Categories</h4>
+      <ul>
+        <li><a href="/#payment">💳 Payment</a></li>
+        <li><a href="/#afford">🏠 Affordability</a></li>
+        <li><a href="/#refi">🔄 Refinance</a></li>
+        <li><a href="/#costs">🧾 Costs &amp; Fees</a></li>
+        <li><a href="/#equity">📈 Equity</a></li>
+      </ul>
+    </div>
+  </aside>
+</main>
+<footer class="footer">
+  <div class="footer__inner">
+    <div>
+      <h4>MortgagesCalc</h4>
+      <p style="font-size:13px;color:#94A3B8">25 free mortgage tools for buyers, refinancers, and homeowners. Independent and ad-supported. No signup, no fees.</p>
+    </div>
+    <div>
+      <h4>Calculators</h4>
+      <ul>
+        <li><a href="/tools/monthly-payment.html">Monthly Payment</a></li>
+        <li><a href="/tools/affordability.html">Affordability</a></li>
+        <li><a href="/tools/refinance.html">Refinance</a></li>
+        <li><a href="/tools/closing-costs.html">Closing Costs</a></li>
+        <li><a href="/tools/rent-vs-buy.html">Rent vs Buy</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Topics</h4>
+      <ul>
+        <li><a href="/#payment">Payment</a></li>
+        <li><a href="/#afford">Affordability</a></li>
+        <li><a href="/#refi">Refinance</a></li>
+        <li><a href="/#costs">Costs &amp; Fees</a></li>
+        <li><a href="/#equity">Equity</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Site</h4>
+      <ul>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="/privacy.html">Privacy</a></li>
+        <li><a href="/sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer__bottom">© 2026 MortgagesCalc · For informational purposes only · Not financial advice</div>
+</footer>
+<script src="/js/common.js"></script>
+<script>
+function calc() {
+const loan = getNum('loan'), r30 = getNum('rate30'), r15 = getNum('rate15');
+if (!(loan>0)) { showError('errMsg','Please enter valid loan amount.'); return; }
+clearError('errMsg');
+const m30 = monthlyPayment(loan, r30, 360);
+const m15 = monthlyPayment(loan, r15, 180);
+const i30 = m30*360 - loan;
+const i15 = m15*180 - loan;
+document.getElementById('pmt30').textContent = fmtMoneyRound(m30);
+document.getElementById('pmt15').textContent = fmtMoneyRound(m15);
+document.getElementById('int30').textContent = fmtMoneyRound(i30);
+document.getElementById('int15').textContent = fmtMoneyRound(i15);
+document.getElementById('cmp30').classList.remove('winner');
+document.getElementById('cmp15').classList.remove('winner');
+document.getElementById('cmp15').classList.add('winner');
+document.getElementById('primaryOut').textContent = fmtMoneyRound(i30 - i15);
+document.getElementById('out_extraMonthly').textContent = fmtMoneyRound(m15 - m30);
+showResult('result');
+}
+</script>
+</body>
+</html>
